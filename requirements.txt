@@ -1,0 +1,11 @@
+pandas
+numpy
+optuna
+fastapi
+uvicorn
+httpx
+streamlit>=1.50
+plotly
+langgraph
+openai
+pytest

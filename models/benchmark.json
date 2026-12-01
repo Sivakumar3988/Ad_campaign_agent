@@ -1,0 +1,30 @@
+[
+  {
+    "policy":"do_nothing",
+    "mean_profit":258004.4858317995,
+    "std_profit":127849.5616430313,
+    "mean_roas":2.1012321177,
+    "mean_spend":241899.86704279
+  },
+  {
+    "policy":"rules_baseline",
+    "mean_profit":578770.2937366435,
+    "std_profit":284861.5096525397,
+    "mean_roas":2.7867115695,
+    "mean_spend":313029.9838833587
+  },
+  {
+    "policy":"rules_tuned",
+    "mean_profit":624917.0627239817,
+    "std_profit":290382.0528804655,
+    "mean_roas":2.3639416205,
+    "mean_spend":456402.4727475167
+  },
+  {
+    "policy":"q_learning",
+    "mean_profit":625871.6353321781,
+    "std_profit":285768.541983385,
+    "mean_roas":2.1992237165,
+    "mean_spend":513504.9903907445
+  }
+]

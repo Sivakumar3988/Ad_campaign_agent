@@ -1,0 +1,8 @@
+{
+  "pause_roas": 1.009416112058353,
+  "decrease_roas": 1.5409882128443688,
+  "increase_roas": 2.008918749155228,
+  "min_clicks": 150,
+  "train_profit": 859612.9953612818,
+  "n_trials": 60
+}
