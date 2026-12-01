@@ -182,10 +182,4 @@ campaign_agent/
 
 Python · Pandas · NumPy · LangGraph · OpenAI API · Optuna · FastAPI · Streamlit · Plotly · SQLite · pytest
 
-## 📄 License
 
-MIT (add a `LICENSE` file before publishing)
-
-## 👤 Author
-
-Your Name · [GitHub](https://github.com/<your-username>) · [LinkedIn](https://www.linkedin.com/in/<your-profile>)
