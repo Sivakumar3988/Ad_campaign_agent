@@ -1,5 +1,5 @@
 <<<<<<< HEAD
-# Campaign Optimization Agent
+# AI Campaign Optimization Agent
 
 An AI agent that analyses ad-campaign performance, decides what to do (scale, trim, pause, keep),
 executes those actions through tool functions in a simulated ad platform, evaluates the profit
